@@ -19,8 +19,12 @@ const anchorBase = isHome ? '' : homeBase;
 <header class="fixed top-0 w-full z-50 glass border-b border-border/20">
   <div class="mx-auto max-w-5xl px-6 h-20 flex items-center justify-between transition-all duration-300">
     <!-- Logo -->
-    <a href={lang === 'en' ? '/' : '/es/'} class="text-2xl font-black tracking-tightest text-foreground hover:text-accent-cyan transition-all group">
-      SG<span class="text-accent-cyan group-hover:animate-pulse">.</span>
+    <a
+      href={homeBase}
+      aria-label={lang === 'es' ? 'Samuel Graterol — Inicio' : 'Samuel Graterol — Home'}
+      class="grid size-11 place-items-center rounded-lg focus-visible:outline-accent-cyan motion-safe:transition-transform motion-safe:hover:scale-105"
+    >
+      <img src="/logo.svg" alt="" width="40" height="40" />
     </a>
 
     <!-- Nav Links (Desktop) -->
